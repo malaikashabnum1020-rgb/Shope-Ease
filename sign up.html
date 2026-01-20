@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+
+    <div class="sign-up">
+        <form>
+        <h1>Sign Up</h1>
+        <i class="fa-solid fa-user"></i>
+        <input type="text"placeholder="Full Name" pattern="[A-Za-z]+" title="only letters allowed" required><br><br>
+      <i class="fa-solid fa-envelope-circle-check"></i>
+        <input type="email"placeholder="Email" patter="[a-z0-9.-%-]+@[a-z0-9.-]+\.[a-z]{2,}$"title="valid email required" required><br><br>
+        <i class="fa-solid fa-lock"></i>
+        <input type="Password" placeholder="password"pattern="(?=.[A-Za-z])(?=.\d)[A-Za-z\d]{8,}"
+            title="Min 8 characters with 1 letter & 1 number" required><br><br>
+    <i class="fa-solid fa-lock"></i>
+        <input type="Conform Password" placeholder="conform password"pattern="(?=.[A-Za-z])(?=.\d)[A-Za-z\d]{8,}"
+            title="Min 8 characters with 1 letter & 1 number" required><br><br>
+        <!-- <td> <input type="text"placeholder="sign in" style="background-color: rgb(14, 216, 7);"></td><br><br> -->
+        <button style="padding: 10px 30px;border-radius: 15px;margin: 5px 0px;">SIGN UP</button>
+        </form>
+
+    </div>
+</body>
+
+</html>

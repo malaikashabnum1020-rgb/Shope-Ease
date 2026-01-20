@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=div, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+    <div class="sign-in">
+        <form>
+            <h1>Sign In</h1>
+      <label>user name</label><br>
+
+                <!-- Input -->
+                <input type="text" placeholder="user Name" pattern="[A-Za-z ]+" title="only letters allowed"
+                    required><br><br>
+               <label>password:</label><br>
+
+                <!-- Input -->
+
+                <input type="Password" placeholder="password" pattern="(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}"
+                    title="Min 8 characters with 1 letter & 1 number" required><br><br>
+
+            <!-- <td> <input type="text"placeholder="sign in" style="background-color: rgb(14, 216, 7);"></td><br><br> -->
+            <button style="padding: 10px 20px;border-radius: 15px;margin: 5px 0px;">Sign in</button>
+        </form>
+    </div>
+
+</body>
+
+</html>

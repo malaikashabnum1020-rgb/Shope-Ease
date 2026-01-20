@@ -1,0 +1,353 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: auto;
+    overflow-x: hidden;
+   
+   background: linear-gradient(135deg, #ffd6e8, #c2e9fb, #fbc2eb, #ffecd2);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #1a1a1a;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.5s;
+}
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* <!-- navbar start --> */
+.navbar {
+    width: 100%;
+    height: 10vh;
+    /* background-color: rgb(44, 61, 155); */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+position: fixed;
+z-index: 1;
+    gap: 20px;
+    font-size: 20px;
+    color: white;
+    /* Background Gradient */
+    background: linear-gradient(135deg, #f8e6ed, #d6e4eb, #eed1e6, #f5e8d7);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #1a1a1a;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.5s;
+}
+
+/* Gradient Animation */
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.navbar h1 {
+    font-weight: 100;
+
+    color: rgb(44, 43, 43);
+
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 25px;
+    color: rgb(22, 22, 22);
+}
+
+.navbar .btn {
+    display: flex;
+    gap: 20px;
+
+
+
+
+}
+
+.btn-btn {
+    padding: 10px 20px;
+    border-radius: 25px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    background-color: white;
+
+    color: rgb(44, 61, 155)
+}
+
+a{
+    text-decoration: none;
+}
+.hero {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    /* vertical center */
+    justify-content: space-evenly;
+    /* horizontal center */
+    flex-wrap: wrap;
+    padding: 60px;
+}
+
+
+.hero-text {
+    width: 45%;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    padding-bottom: 20px;
+    color: #070707;
+    /* Pinkish Heading */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.hero-text p {
+    font-size: 20px;
+    line-height: 30px;
+    color: #2c2c54;
+    /* Dark Text for readability */
+}
+
+.hero-img {
+    width: 45%;
+}
+
+.hero-img img {
+    width: 100%;
+    border-radius: 20px;
+    height: 60vh;
+    border: none;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.hero-img img:hover {
+    transform: scale(1.05);
+    /* slight zoom effect */
+}
+
+/* Button Style */
+.hero-btn {
+    padding: 12px 30px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: bold;
+  
+    color: #fff;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: linear-gradient(45deg, #fad0c4, #ff9a9e);
+    transform: scale(1.05);
+}
+
+.cards-section {
+    width: 100%;
+    height: 100vh;
+    /* background-color: #ff9a9e; */
+    padding: 10px 20px 20px 20px;
+  
+}
+
+.cards-section h1{
+    text-align: center;
+    padding: 20px;
+    font-size: 52px;
+}
+.cards-section h2{
+    font-size: 40px;
+    text-align: center;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.cards-cards{
+    width: 100%;
+    height:80vh ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    margin: 0px;
+     padding: 10px 20px 20px 20px;
+
+    text-align: center;}
+
+.cards {
+    width: 30%;
+    height: auto;
+padding: 0px 0px 10px 0px;
+  
+ 
+}
+
+.cards img{
+    width: 100%;
+    border-radius: 15px;
+       object-fit: cover;
+    transition: transform 0.5s;
+    
+}
+.cards img:hover {
+  
+    transform: scale(1.05);}
+.cards button{
+  margin: 6px;
+padding: 10px 30px;
+border-radius:15px;
+border: none;
+background-color: #c48b8d;
+}
+.cards button:hover{
+    background-color: #ff9a9e ;
+    /* border: 2px solid  #bb6265; */
+}
+.contact{
+        width: 100%;
+    height:100vh ;
+    padding: 20px 30px 20px 30px;
+}
+fieldset{
+    padding: 20px 20px;
+    width: 45%;
+    height: 490px;
+    font-size: 23px;
+    /* justify-content: center; */
+    margin: auto;
+    border-radius: 15px;
+    text-align: center;
+  
+}
+fieldset label{
+display: block;
+text-align: left;
+font-size: 20px;
+}
+.contact h1{
+    text-align: center;
+    font-size: 57px;
+    padding: 10px;
+}
+input{
+    width: 70%;
+    height: 38px;
+    border-radius: 16px;
+    font-size: 20px;
+    text-align: center;
+   
+}
+.contact button{
+    padding: 12px 40px;
+    border-radius: 19px;
+    font-size: 20px;
+    margin: 8px;
+    
+}
+.footer{
+    width: 100%;
+    height:50vh ;
+    display: flex;
+    /* align atem center hata hota hai q k div sab label par aja ta jai */
+    /* align-items: center; */
+    justify-content: space-around;
+    flex-wrap: wrap;
+    /* padding: 40px; */
+    color: rgb(12, 12, 12);
+    /* background-color: #070707; */
+    text-align: center;
+}
+.footer h3{
+padding: 22px;
+font-weight: bolder;
+font-size: 25px;
+}
+.footer ul li{
+list-style: none;
+padding: 8px;
+
+}
+.footer ul li a{
+text-decoration: none;
+color: rgb(10, 10, 10);
+
+}
+.sign-in{
+    
+    width: 30%;
+
+text-align: center;
+margin: 20px 90px;
+padding: 80px;
+background-color: #080135;
+color: white;
+border-radius: 15px;
+}
+label{
+    text-align: right;
+}
+.sign-in h1{
+    text-align: left;
+    padding: 10px;
+}
+
+ .sign-in input{
+    width: 250px;
+}
+.sign-up{
+padding: 60px;
+background-color: #033d47;
+width: 40%;
+text-align: center;
+margin: 30px 100px;
+border-radius: 50%;
+}
+.sign-up i{
+background-color: white;
+font-size: 30px;
+color: rgb(5, 5, 5);
+padding-bottom: 8px;
+
+
+}
+.sign-up h1{
+    padding: 20px;
+    color: white;
+}
